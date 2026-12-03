@@ -834,5 +834,30 @@
       "17966096145250103"
     ],
     "permalink": "https://www.instagram.com/reel/Dgb4cmGR4H0/"
+  },
+  "2026-12-03-feed": {
+    "publishedAt": "2026-12-03T06:11:43.181Z",
+    "kind": "feed",
+    "mediaIds": [
+      "17995451732861668"
+    ],
+    "permalink": "https://www.instagram.com/p/DgedMDpIGiB/"
+  },
+  "2026-12-03-story": {
+    "publishedAt": "2026-12-03T06:11:58.241Z",
+    "kind": "story",
+    "mediaIds": [
+      "17916516147585505",
+      "18190489273419499"
+    ],
+    "permalink": null
+  },
+  "2026-12-03-reel": {
+    "publishedAt": "2026-12-03T06:12:30.390Z",
+    "kind": "reel",
+    "mediaIds": [
+      "18401838160200155"
+    ],
+    "permalink": "https://www.instagram.com/reel/DgedP13oFZW/"
   }
 }
