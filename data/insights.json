@@ -139,6 +139,10 @@
     {
       "date": "2026-12-02",
       "count": 12
+    },
+    {
+      "date": "2026-12-03",
+      "count": 12
     }
   ],
   "media": {
@@ -789,7 +793,7 @@
     "2026-11-19-feed": {
       "mediaId": "18189986449419330",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:28.771Z",
+      "fetchedAt": "2026-12-03T05:51:19.476Z",
       "publishedAt": "2026-11-19T06:11:56.405Z",
       "permalink": "https://www.instagram.com/p/Df6aFSwm_DT/",
       "reach": 0,
@@ -811,7 +815,7 @@
     "2026-11-19-reel": {
       "mediaId": "18117695237326695",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:28.997Z",
+      "fetchedAt": "2026-12-03T05:51:19.720Z",
       "publishedAt": "2026-11-19T06:13:48.891Z",
       "permalink": "https://www.instagram.com/reel/Df6aOLsgioB/",
       "reach": 4,
@@ -823,7 +827,7 @@
     "2026-11-20-feed": {
       "mediaId": "17926186695225593",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:29.290Z",
+      "fetchedAt": "2026-12-03T05:51:19.973Z",
       "publishedAt": "2026-11-20T06:11:44.697Z",
       "permalink": "https://www.instagram.com/p/Df8-2n6kdaY/",
       "reach": 0,
@@ -845,7 +849,7 @@
     "2026-11-20-reel": {
       "mediaId": "18189567985420736",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:29.515Z",
+      "fetchedAt": "2026-12-03T05:51:20.190Z",
       "publishedAt": "2026-11-20T06:13:03.166Z",
       "permalink": "https://www.instagram.com/reel/Df8-8cGgrdP/",
       "reach": 29,
@@ -857,7 +861,7 @@
     "2026-11-21-feed": {
       "mediaId": "18030852296870966",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:29.967Z",
+      "fetchedAt": "2026-12-03T05:51:20.452Z",
       "publishedAt": "2026-11-21T06:11:37.550Z",
       "permalink": "https://www.instagram.com/p/Df_jo4_lkzs/",
       "reach": 0,
@@ -879,7 +883,7 @@
     "2026-11-21-reel": {
       "mediaId": "18106079858049865",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:30.212Z",
+      "fetchedAt": "2026-12-03T05:51:20.688Z",
       "publishedAt": "2026-11-21T06:12:26.650Z",
       "permalink": "https://www.instagram.com/reel/Df_jshxjR-I/",
       "reach": 18,
@@ -891,7 +895,7 @@
     "2026-11-22-feed": {
       "mediaId": "17893992834619561",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:31.227Z",
+      "fetchedAt": "2026-12-03T05:51:20.918Z",
       "publishedAt": "2026-11-22T06:11:47.269Z",
       "permalink": "https://www.instagram.com/p/DgCIc19lVQq/",
       "reach": 0,
@@ -913,7 +917,7 @@
     "2026-11-22-reel": {
       "mediaId": "18054075287619121",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:31.498Z",
+      "fetchedAt": "2026-12-03T05:51:22.282Z",
       "publishedAt": "2026-11-22T06:12:57.277Z",
       "permalink": "https://www.instagram.com/reel/DgCIhrLlF7N/",
       "reach": 98,
@@ -925,7 +929,7 @@
     "2026-11-23-feed": {
       "mediaId": "18026822933714577",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:31.774Z",
+      "fetchedAt": "2026-12-03T05:51:22.617Z",
       "publishedAt": "2026-11-23T06:11:39.469Z",
       "permalink": "https://www.instagram.com/p/DgEtOrrlvXB/",
       "reach": 0,
@@ -947,7 +951,7 @@
     "2026-11-23-reel": {
       "mediaId": "18124239757972588",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:32.018Z",
+      "fetchedAt": "2026-12-03T05:51:22.876Z",
       "publishedAt": "2026-11-23T06:12:40.882Z",
       "permalink": "https://www.instagram.com/reel/DgEtSqliAG3/",
       "reach": 9,
@@ -959,7 +963,7 @@
     "2026-11-24-feed": {
       "mediaId": "18103582097641976",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:32.320Z",
+      "fetchedAt": "2026-12-03T05:51:23.167Z",
       "publishedAt": "2026-11-24T06:11:41.559Z",
       "permalink": "https://www.instagram.com/p/DgHSCNjkUME/",
       "reach": 0,
@@ -981,7 +985,7 @@
     "2026-11-24-reel": {
       "mediaId": "18141780445727356",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:32.585Z",
+      "fetchedAt": "2026-12-03T05:51:23.416Z",
       "publishedAt": "2026-11-24T06:12:44.236Z",
       "permalink": "https://www.instagram.com/reel/DgHSFoCjQbi/",
       "reach": 37,
@@ -993,7 +997,7 @@
     "2026-11-25-feed": {
       "mediaId": "18416623360091503",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:32.860Z",
+      "fetchedAt": "2026-12-03T05:51:23.825Z",
       "publishedAt": "2026-11-25T06:11:49.714Z",
       "permalink": "https://www.instagram.com/p/DgJ21ieFkaF/",
       "reach": 0,
@@ -1015,7 +1019,7 @@
     "2026-11-25-reel": {
       "mediaId": "18053063630817157",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:33.088Z",
+      "fetchedAt": "2026-12-03T05:51:24.035Z",
       "publishedAt": "2026-11-25T06:12:50.543Z",
       "permalink": "https://www.instagram.com/reel/DgJ25klw_17/",
       "reach": 18,
@@ -1027,7 +1031,7 @@
     "2026-11-26-feed": {
       "mediaId": "18110701298623279",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:33.329Z",
+      "fetchedAt": "2026-12-03T05:51:24.276Z",
       "publishedAt": "2026-11-26T07:41:42.555Z",
       "permalink": "https://www.instagram.com/p/DgMl7GelmYn/",
       "reach": 0,
@@ -1049,7 +1053,7 @@
     "2026-11-26-reel": {
       "mediaId": "18002931537108036",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:33.644Z",
+      "fetchedAt": "2026-12-03T05:51:24.493Z",
       "publishedAt": "2026-11-26T07:42:42.053Z",
       "permalink": "https://www.instagram.com/reel/DgMl-dTAsyT/",
       "reach": 5,
@@ -1061,7 +1065,7 @@
     "2026-11-27-feed": {
       "mediaId": "18160433437524725",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:33.970Z",
+      "fetchedAt": "2026-12-03T05:51:24.742Z",
       "publishedAt": "2026-11-27T06:11:54.631Z",
       "permalink": "https://www.instagram.com/p/DgPAcSijnd9/",
       "reach": 0,
@@ -1083,7 +1087,7 @@
     "2026-11-27-reel": {
       "mediaId": "18125375500921744",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:34.165Z",
+      "fetchedAt": "2026-12-03T05:51:24.988Z",
       "publishedAt": "2026-11-27T06:13:06.326Z",
       "permalink": "https://www.instagram.com/reel/DgPAhQIIpem/",
       "reach": 14,
@@ -1095,7 +1099,7 @@
     "2026-11-28-feed": {
       "mediaId": "18112739638919560",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:34.501Z",
+      "fetchedAt": "2026-12-03T05:51:25.223Z",
       "publishedAt": "2026-11-28T06:11:48.168Z",
       "permalink": "https://www.instagram.com/p/DgRlOWVjt_z/",
       "reach": 1,
@@ -1117,7 +1121,7 @@
     "2026-11-28-reel": {
       "mediaId": "18132631771925495",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:34.704Z",
+      "fetchedAt": "2026-12-03T05:51:25.449Z",
       "publishedAt": "2026-11-28T06:12:52.495Z",
       "permalink": "https://www.instagram.com/reel/DgRlSRbuTro/",
       "reach": 17,
@@ -1129,7 +1133,7 @@
     "2026-11-29-feed": {
       "mediaId": "18657093223058225",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:35.100Z",
+      "fetchedAt": "2026-12-03T05:51:25.757Z",
       "publishedAt": "2026-11-29T06:11:49.422Z",
       "permalink": "https://www.instagram.com/p/DgUKBJFEWb3/",
       "reach": 1,
@@ -1151,7 +1155,7 @@
     "2026-11-29-reel": {
       "mediaId": "18182056123385250",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:35.487Z",
+      "fetchedAt": "2026-12-03T05:51:25.983Z",
       "publishedAt": "2026-11-29T06:12:51.055Z",
       "permalink": "https://www.instagram.com/reel/DgUKGk2Pn6Z/",
       "reach": 100,
@@ -1163,7 +1167,7 @@
     "2026-11-30-feed": {
       "mediaId": "18147386890721088",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:35.717Z",
+      "fetchedAt": "2026-12-03T05:51:26.208Z",
       "publishedAt": "2026-11-30T06:11:43.404Z",
       "permalink": "https://www.instagram.com/p/DgWuzgmldbg/",
       "reach": 0,
@@ -1185,7 +1189,7 @@
     "2026-11-30-reel": {
       "mediaId": "18145851157614167",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:35.958Z",
+      "fetchedAt": "2026-12-03T05:51:26.422Z",
       "publishedAt": "2026-11-30T06:13:05.127Z",
       "permalink": "https://www.instagram.com/reel/DgWu5J5hP4s/",
       "reach": 10,
@@ -1197,7 +1201,7 @@
     "2026-12-01-feed": {
       "mediaId": "18459297586126548",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T02:59:36.325Z",
+      "fetchedAt": "2026-12-03T05:51:26.652Z",
       "publishedAt": "2026-12-01T06:11:43.915Z",
       "permalink": "https://www.instagram.com/p/DgZTmjEFl_S/",
       "reach": 0,
@@ -1219,10 +1223,10 @@
     "2026-12-01-reel": {
       "mediaId": "17923274097461857",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T02:59:37.020Z",
+      "fetchedAt": "2026-12-03T05:51:26.963Z",
       "publishedAt": "2026-12-01T06:13:04.427Z",
       "permalink": "https://www.instagram.com/reel/DgZTs6QoSCu/",
-      "reach": 4,
+      "reach": 6,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -1231,7 +1235,7 @@
     "2026-12-02-feed": {
       "mediaId": "18135580610504514",
       "kind": "feed",
-      "fetchedAt": "2026-12-02T06:12:43.788Z",
+      "fetchedAt": "2026-12-03T05:51:27.253Z",
       "publishedAt": "2026-12-02T06:11:41.900Z",
       "permalink": "https://www.instagram.com/p/Dgb4ZBtGyqV/",
       "reach": 0,
@@ -1243,7 +1247,7 @@
     "2026-12-02-story": {
       "mediaId": "18137296306783280",
       "kind": "story",
-      "fetchedAt": "2026-12-02T06:12:44.246Z",
+      "fetchedAt": "2026-12-03T05:51:27.524Z",
       "publishedAt": "2026-12-02T06:11:54.445Z",
       "permalink": null,
       "reach": 0,
@@ -1253,10 +1257,10 @@
     "2026-12-02-reel": {
       "mediaId": "17966096145250103",
       "kind": "reel",
-      "fetchedAt": "2026-12-02T06:12:44.495Z",
+      "fetchedAt": "2026-12-03T05:51:27.781Z",
       "publishedAt": "2026-12-02T06:12:42.402Z",
       "permalink": "https://www.instagram.com/reel/Dgb4cmGR4H0/",
-      "reach": 0,
+      "reach": 3,
       "likes": 0,
       "comments": 0,
       "saved": 0,
@@ -1264,7 +1268,7 @@
     }
   },
   "username": "trafikken.oslo",
-  "updatedAt": "2026-12-02T07:41:14.466Z",
+  "updatedAt": "2026-12-03T05:51:27.781Z",
   "profile": {
     "name": "Trafikken Oslo",
     "bio": 140,
@@ -1273,6 +1277,6 @@
     "follows": 12,
     "followers": 12,
     "media": 34,
-    "checkedAt": "2026-12-02T07:41:14.466Z"
+    "checkedAt": "2026-12-03T05:51:19.192Z"
   }
 }
