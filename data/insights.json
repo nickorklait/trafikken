@@ -1645,10 +1645,44 @@
       "comments": 0,
       "saved": 0,
       "shares": 0
+    },
+    "2026-12-13-feed": {
+      "mediaId": "18121818784823759",
+      "kind": "feed",
+      "fetchedAt": "2026-12-13T06:13:19.384Z",
+      "publishedAt": "2026-12-13T06:12:03.421Z",
+      "permalink": "https://www.instagram.com/p/Dg4NLUenCye/",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0
+    },
+    "2026-12-13-story": {
+      "mediaId": "18123584266957764",
+      "kind": "story",
+      "fetchedAt": "2026-12-13T06:13:19.587Z",
+      "publishedAt": "2026-12-13T06:12:25.423Z",
+      "permalink": null,
+      "reach": 0,
+      "replies": 0,
+      "shares": 0
+    },
+    "2026-12-13-reel": {
+      "mediaId": "18116435717332312",
+      "kind": "reel",
+      "fetchedAt": "2026-12-13T06:13:19.783Z",
+      "publishedAt": "2026-12-13T06:13:18.222Z",
+      "permalink": "https://www.instagram.com/reel/Dg4NQedJpsU/",
+      "reach": 0,
+      "likes": 0,
+      "comments": 0,
+      "saved": 0,
+      "shares": 0
     }
   },
   "username": "trafikken.oslo",
-  "updatedAt": "2026-12-13T05:51:30.175Z",
+  "updatedAt": "2026-12-13T06:13:19.783Z",
   "profile": {
     "name": "Trafikken Oslo",
     "bio": 140,
@@ -1656,7 +1690,7 @@
     "website": false,
     "follows": 12,
     "followers": 12,
-    "media": 44,
-    "checkedAt": "2026-12-13T05:51:21.392Z"
+    "media": 45,
+    "checkedAt": "2026-12-13T06:13:19.072Z"
   }
 }
