@@ -1,12 +1,14 @@
 {
   "generate": {
-    "at": "2026-12-15T02:07:27.376Z",
-    "date": "2026-12-15",
-    "total": 503835,
-    "diff": -2,
+    "at": "2026-12-16T02:28:18.078Z",
+    "date": "2026-12-16",
+    "total": 438400,
+    "diff": -1,
     "passed": 2,
     "errors": [],
-    "warnings": []
+    "warnings": [
+      "ikke fullt målt i går, utelatt: E6 Manglerud"
+    ]
   },
   "publish": {
     "at": "2026-12-15T06:12:51.316Z",
