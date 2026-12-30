@@ -1,16 +1,12 @@
 {
   "generate": {
-    "at": "2026-12-29T05:51:25.448Z",
-    "date": "2026-12-29",
-    "total": 0,
-    "diff": 0,
-    "passed": 1,
-    "errors": [
-      "bare 0 av 8 punkter fullt målt i går (minst 6)"
-    ],
-    "warnings": [
-      "ikke fullt målt i går, utelatt: E18 Slependen, E18 Høvik, E18 Frognerstranda, Ring 3 Smestad, Ring 3 Grefsen, E6 Manglerud, E6 Karihaugen, Rv 4 Ammerud"
-    ]
+    "at": "2026-12-30T05:51:17.304Z",
+    "date": "2026-12-30",
+    "total": 399399,
+    "diff": -23,
+    "passed": 2,
+    "errors": [],
+    "warnings": []
   },
   "publish": {
     "at": "2026-12-28T06:13:12.857Z",
