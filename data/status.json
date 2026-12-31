@@ -9,14 +9,13 @@
     "warnings": []
   },
   "publish": {
-    "at": "2026-12-30T06:50:02.148Z",
+    "at": "2026-12-31T06:13:43.159Z",
     "paused": false,
-    "published": [],
-    "failed": [
-      {
-        "key": "2026-12-30-feed",
-        "error": "Only photo or video can be accepted as media type. (status 400)"
-      }
-    ]
+    "published": [
+      "2026-12-31-feed",
+      "2026-12-31-story",
+      "2026-12-31-reel"
+    ],
+    "failed": []
   }
 }
